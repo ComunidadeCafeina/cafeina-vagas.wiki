@@ -6,7 +6,7 @@ Nós somos um grupo de vagas para iniciantes da TI que estão buscando sua prime
 
 - Áreas que compartilhamos: todas as áreas de tecnologia como desenvolvimento de software, produtos, agilidade, UX/UI, QA, automatização de testes, dados, infra, suporte e outros.
 
-PS: Não postamos vagas de design gráfico e afins.
+> PS: Não postamos vagas de design gráfico e afins.
 
 - A vaga não deve pedir nenhum tipo de experiência, seja de tempo ou vivência com alguma tecnologia.
 
