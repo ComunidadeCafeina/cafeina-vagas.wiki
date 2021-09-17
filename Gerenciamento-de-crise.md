@@ -16,3 +16,4 @@ Ao desvincular o grupo de chat, não será mais possível comentar nos posts do 
 2. Clique em "Conversa".
 3. Desvincule o grupo de conversa.
 
+![](https://i.ibb.co/W6dMJC0/Screenshot-20210916-205559-Telegram.jpg)
