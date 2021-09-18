@@ -14,7 +14,7 @@ Para postar vagas no canal Cafeína Literária, seguimos os critérios abaixo.
 
 4. A vaga deve pagar no mínimo R$600 (4h/dia) e R$900 (6h/dia) - sendo esses valores já bem baixos. 
 
-5. A empresa não deve ser contra programas de inclusões sociais, como vagas para mulheres ou PCD. Qualquer sinal de incompatibilidade do gênero, não postaremos a vaga.
+5. A empresa não deve ser contra programas de inclusões sociais, como vagas para mulheres ou PCD. Qualquer sinal de incompatibilidade de ideais, não postaremos a vaga.
 
 6. Para postar a vaga, devemos ter obrigatoriamente: área da vaga (backend, frontend, etc), nível (estágio, trainee ou júnior), localidade e link/email de contato. Salvo vagas com link com informações suficientes para se inscrever na vaga.
 
