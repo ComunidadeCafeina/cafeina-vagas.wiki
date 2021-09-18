@@ -24,4 +24,4 @@ Para postar vagas no canal Cafeína Literária, seguimos os critérios abaixo.
 
 9. Empresas com reclamações dos membros do grupo não serão compartilhadas.
 
-10. Não postamos vagas com propostas duvidosas, com excesso de requisitos e falta de profissionalismo.
+10. Não postamos vagas com propostas duvidosas, com excesso de requisitos e falta de profissionalismo (ex: vagas com cara de golpe)
