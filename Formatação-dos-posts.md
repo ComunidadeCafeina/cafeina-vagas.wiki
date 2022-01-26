@@ -7,7 +7,7 @@ Os emoticons que usamos são esses abaixo.
 Modelo básico:
 ```
 💻 Área | #backend #frontend #dev $tecnologia #dados #infra #produtos #qa #automacao (tudo sem acento)
-🧒🏽 Nível | #estagio, #trainee ou #junior
+🧒🏽 Nível | #jovemaprendiz, #estagio, #trainee ou #junior
 🌍 Local | Ex: #remoto ou #UF (sp, mg, rj) + cidade se tiver
 
 Descrição da vaga
