@@ -16,7 +16,7 @@ Para postar vagas no canal Cafeína Vagas, seguimos os critérios abaixo.
 
 5. A empresa não deve ser contra programas de inclusões sociais, como vagas para mulheres ou PCD. Qualquer sinal de incompatibilidade de ideais, não postaremos a vaga.
 
-6. Para postar a vaga, devemos ter obrigatoriamente: área da vaga (backend, frontend, etc), nível (estágio, trainee ou júnior), localidade e link/email de contato. Salvo vagas com link com informações suficientes para se inscrever na vaga.
+6. Para postar a vaga, devemos ter obrigatoriamente: área da vaga (backend, frontend, etc), nível (jovem aprendiz, estágio, trainee ou júnior), localidade e link/email de contato. Salvo vagas com link com informações suficientes para se inscrever na vaga.
 
 7. Evitar postar vagas com mais de 7 dias postada. Quanto mais recente, maiores as chances do candidato.
 
