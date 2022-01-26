@@ -2,9 +2,9 @@
 
 ---
 
-Para postar vagas no canal Cafeína Literária, seguimos os critérios abaixo.
+Para postar vagas no canal Cafeína Vagas, seguimos os critérios abaixo.
 
-1. Aceitamos apenas nos níveis: estágio, trainee ou júnior.
+1. Aceitamos apenas nos níveis: jovem aprendiz, estágio, trainee ou júnior.
 
 2. Áreas que compartilhamos: todas as áreas de tecnologia como desenvolvimento de software, produtos, agilidade, UX/UI, QA, automatização de testes, dados, infra, suporte e outros.
 
