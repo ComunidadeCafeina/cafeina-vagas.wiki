@@ -4,11 +4,11 @@ Usamos emoticons nos posts para organização e facilitar a visualização.
 
 Os emoticons que usamos são esses abaixo.
 
-Modelo básico:
+Modelo básico (use apenas as hashtags que fazem sentido pra vaga):
 ```
-💻 #backend #frontend #dev $tecnologia #dados #infra #produtos #qa #automacao (tudo sem acento)
+💻 #backend #frontend #dev #tecnologia #dados #infra #produtos #qa #automacao (tudo sem acento)
 🧒🏽 #jovemaprendiz, #estagio, #trainee ou #junior
-🌍 Ex: #remoto ou #UF (sp, mg, rj) + cidade se tiver
+🌍 #remoto #UF (sp, mg, rj) + cidade se tiver
 
 Descrição da vaga
 
