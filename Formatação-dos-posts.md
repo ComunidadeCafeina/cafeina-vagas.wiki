@@ -37,5 +37,5 @@ Tags de diversidade:
 🏳️‍🌈 #LGBTQIA+
 ♿️ #PCD
 👵🏽 #MelhorIdade
-🏳‍⚧ #PessoaTrans
+🏳‍⚧ #PessoasTrans
 ```
