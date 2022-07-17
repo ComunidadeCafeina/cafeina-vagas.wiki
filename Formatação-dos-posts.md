@@ -13,6 +13,8 @@ Modelo básico (use apenas as hashtags que fazem sentido pra vaga):
 Descrição da vaga
 
 🔗 Link da vaga
+
+☕️ Acompanhe vagas e conteúdos para iniciantes em TI no Telegram da @CafeinaVagas
 ```
 
 Modelo incrementado:
@@ -28,6 +30,8 @@ Descrição da vaga
 
 🔗 Link da vaga
 💌 Email
+
+☕️ Acompanhe vagas e conteúdos para iniciantes em TI no Telegram da @CafeinaVagas
 ```
 
 Tags de diversidade:
