@@ -5,7 +5,7 @@ Nessa página é descrito como deveremos agir caso o grupo esteja fora do contro
 Para banir um usuário, é necessário ter privilégio de admin e usar o seguinte comando:
 
 ```
-/ban@CafeinaBot @Usuário (descreva o motivo aqui)
+/banir @Usuário (descreva o motivo aqui)
 ```
 
 ## Desvincular o grupo de chat
