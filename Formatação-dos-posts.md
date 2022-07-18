@@ -34,9 +34,9 @@ Descrição da vaga
 ☕️ Acompanhe vagas e conteúdos para iniciantes em TI no Telegram da @CafeinaVagas (em itálico)
 ```
 
-Modelo básico para cursos/eventos/conteúdos (use as hashtags que fazem sentido pro post):
+Modelo básico para cursos, eventos e conteúdos (use as hashtags que fazem sentido pro post):
 ```
-#curso #evento #artigo #dica (tudo sem acento) | Título do conteúdo 
+#curso #evento #artigo #dica (tudo sem acento) | Título do conteúdo (em negrito)
 #com_certificado (caso não tenha certificado, deixe sem tag)
 ♀️ #ParaMulheres ✊🏿 #PessoasNegras (caso não tenha inclusão de minoriais, deixe sem tag)
 🗓 Inscrições até 00/00 ou Início das aulas 00/00 às 21h
@@ -48,6 +48,19 @@ Descrição resumida do curso/evento/artigo/dica
 ☕️ Acompanhe vagas e conteúdos para iniciantes em TI no Telegram da @CafeinaVagas (em itálico)
 ```
 
+> 🎇 **Dica:** você pode comentar seu post adicionando os requisitos da vaga ou curso.
+
+Modelo simples para requisitos:
+
+```
+Requistos: (em negrito)
+
+- Estar matriculado em alguma instituição de ensino superior;
+
+- Conhecimento em lógica da programação;
+
+- Ter vontade de aprender.
+```
 
 Tags de diversidade:
 ```
