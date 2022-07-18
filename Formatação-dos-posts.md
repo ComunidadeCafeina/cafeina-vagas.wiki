@@ -14,7 +14,7 @@ Descrição da vaga
 
 🔗 Link da vaga
 
-☕️ Acompanhe vagas e conteúdos para iniciantes em TI no Telegram da @CafeinaVagas
+☕️ Acompanhe vagas e conteúdos para iniciantes em TI no Telegram da @CafeinaVagas (em itálico)
 ```
 
 Modelo incrementado para vagas:
@@ -31,12 +31,21 @@ Descrição da vaga
 🔗 Link da vaga
 💌 Email
 
-☕️ Acompanhe vagas e conteúdos para iniciantes em TI no Telegram da @CafeinaVagas
+☕️ Acompanhe vagas e conteúdos para iniciantes em TI no Telegram da @CafeinaVagas (em itálico)
 ```
 
-Modelo básico para cursos/eventos/conteúdos:
+Modelo básico para cursos/eventos/conteúdos (use as hashtags que fazem sentido pro post):
 ```
-teste
+#curso #evento #artigo #dica (tudo sem acento) | Título do conteúdo 
+#com_certificado (caso não tenha certificado, deixe sem tag)
+♀️ #ParaMulheres ✊🏿 #PessoasNegras (caso não tenha inclusão de minoriais, deixe sem tag)
+🗓 Inscrições até 00/00 ou Início das aulas 00/00 às 21h
+
+Descrição resumida do curso/evento/artigo/dica
+
+🔗 Link do curso/evento/artigo/dica
+
+☕️ Acompanhe vagas e conteúdos para iniciantes em TI no Telegram da @CafeinaVagas (em itálico)
 ```
 
 
