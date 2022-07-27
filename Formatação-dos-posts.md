@@ -32,6 +32,7 @@ Descrição da vaga
 💰 Salário | Ex: R$ 900 (6h) ou R$ 600 (4h)
 🗓 Data final de inscrição | Ex: Até 30/09
 🎓 Formação até
+🇺🇸 #ingles - Avançado, Fluente, Intermediário, Técnico
 
 Descrição da vaga
 
@@ -49,6 +50,7 @@ Descrição da vaga
 #com_certificado (caso não tenha certificado, deixe sem tag)
 ♀️ #ParaMulheres ✊🏿 #PessoasNegras (caso não tenha inclusão de minoriais, deixe sem tag)
 🗓 Inscrições até 00/00 ou Início das aulas 00/00 às 21h
+🇺🇸 #em_ingles
 
 Descrição resumida do curso/evento/artigo/dica
 
