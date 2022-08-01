@@ -6,7 +6,7 @@ Usamos emojis nos posts para organização e facilitar a visualização.
 
 #### Modelo básico para vagas (use apenas as hashtags que fazem sentido pra vaga):
 ```
-💻 #backend #frontend #dev #tecnologia #dados #infra #produtos #QA #automacao #ui_ux #BI (sem acento)
+💻 #backend #frontend #dev #tecnologia #dados #infra #produtos #QA #automacao #UI_UX #BI (sem acento)
 🧒🏽 #jovemaprendiz, #estagio, #trainee, #junior
 🌍 #remoto #UF (Cidade1, Cidade2)
 🌍 #hibrido #UF (Cidade1, Cidade2)
