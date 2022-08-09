@@ -33,6 +33,7 @@ Descrição da vaga
 🗓 Data final de inscrição | Ex: Até 30/09
 🎓 Formação até
 🇺🇸 #ingles - Avançado, Fluente, Intermediário, Técnico
+💞 #Voluntariado
 
 Descrição da vaga
 
