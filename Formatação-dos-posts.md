@@ -30,7 +30,7 @@ Descrição da vaga
 🧒🏽 Nível
 🌍 Local
 💰 Salário | Ex: R$ 900 (6h) ou R$ 600 (4h)
-🗓 Data final de inscrição | Ex: Até 30/09
+🗓 Data final de inscrição | Ex: Inscrições até 30/09
 🎓 Formação até
 🇺🇸 #ingles - Avançado, Fluente, Intermediário, Técnico
 💞 #Voluntariado
