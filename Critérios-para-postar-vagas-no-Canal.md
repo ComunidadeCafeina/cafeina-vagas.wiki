@@ -8,7 +8,7 @@ Para postar vagas no canal Cafeína Vagas, seguimos os critérios abaixo.
 
 2. Áreas que compartilhamos: todas as áreas de tecnologia como desenvolvimento de software, produtos, agilidade, UX/UI, QA, automatização de testes, dados, infra, suporte e outros.
 
-> PS: Não postamos vagas de design gráfico e afins.
+> PS: Não postamos vagas de design gráfico e cursos de faculdade que não são da área de tecnologia.
 
 3. A vaga não deve pedir nenhum tipo de experiência, seja de tempo ou vivência com alguma tecnologia.
 
