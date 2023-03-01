@@ -25,3 +25,5 @@ Para postar vagas no canal Cafeína Vagas, seguimos os critérios abaixo.
 9. Empresas com reclamações dos membros do grupo não serão compartilhadas.
 
 10. Não postamos vagas com propostas duvidosas, com excesso de requisitos e falta de profissionalismo (ex: vagas com cara de golpe).
+
+11. Todos os conteúdos que postamos devem ser **gratuitos**, e preferencialmente em português. Caso não seja em português, adicionar a tag da linguagem correspondente.
