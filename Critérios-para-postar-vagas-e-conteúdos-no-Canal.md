@@ -1,4 +1,4 @@
-#### :rocket: **Objetivo:** Somos um grupo de vagas para iniciantes da TI que estão buscando sua primeira oportunidade
+#### 🚀 **Objetivo:** Somos uma comunidade que compartilha vagas e conteúdos para iniciantes da TI que estão buscando sua primeira oportunidade
 
 ---
 
