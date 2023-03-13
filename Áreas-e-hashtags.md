@@ -15,7 +15,7 @@
 | #cloud  | Cloud, Nuvem, AWS, Azure, Google Cloud Platform (GCP)  |
 | #segurança  | Analista de Segurança, Red Team, Blue Team, Cyber Security |
 | #nocode #lowcode  | SAP, Sales Force  |
-| #QA  | QA, Quality Assurance, Analista de Qualidade, Qualidade de Software  |
+| #QA  | QA, Quality Assurance, Analista de Qualidade, Qualidade de Software, Testes, Tester, Automação de Testes  |
 | #UX_UI  | UX/UI |
 | #produtos  | Agilidade, Agilista, Product Owner (PO), Scrum Master (SM), Agile Master (AM), Product Manager (PM) |
 
