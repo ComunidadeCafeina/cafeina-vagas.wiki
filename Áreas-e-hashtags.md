@@ -3,7 +3,8 @@
 | Hashtag  | Área (termos) |
 | ------------- | ------------- |
 | #frontend  | Front-end, Frontend, Javascript |
-| #backend  | Back-end, Backend, Java, Dot Net, .NET, Python, Go, Golang, Node |
+| #backend  | Back-end, Backend, Java, Dot Net, .NET, Python, PHP, Go, Golang, Node, Ruby, Ruby on Rails |
+| #mobile | Mobile, Aplicativo, Android, iOS, Swift, Kotlin |
 | #fullstack  | Full-stack, Fullstack, Javascript + Alguma linguagem de backend listada acima |
 | #dados  | Cientista de Dados, Data Science, Big Data |
 | #BI  | BI, Business Intelligence  |
