@@ -7,6 +7,7 @@
 | #mobile | Mobile, Aplicativo, Android, iOS, Swift, Kotlin, Ionic, React Native |
 | #fullstack  | Full-stack, Fullstack, Javascript + Alguma linguagem de backend listada acima |
 | #games  | Games, Jogos |
+| #RPA  | RPA, Automação, UIPath |
 | #dados  | Cientista de Dados, Data Science, Big Data, Engenharia de Dados |
 | #BI  | BI, Business Intelligence  |
 | #dba  | Banco de Dados, Oracle, Database, PostgreSQL |
