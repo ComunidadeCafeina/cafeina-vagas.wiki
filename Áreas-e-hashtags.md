@@ -3,7 +3,7 @@
 | Hashtag  | Área (termos) |
 | ------------- | ------------- |
 | #frontend  | Front-end, Frontend, Javascript, React, Angular, Vue.js |
-| #backend  | Back-end, Backend, Java, Spring, Springboot, Dot Net, .NET, Python, PHP, Go, Golang, Node, Ruby, Ruby on Rails |
+| #backend  | Back-end, Backend, Java, Spring, Springboot, Dot Net, .NET, C#, C-sharp, Python, PHP, Go, Golang, Node, Ruby, Ruby on Rails |
 | #mobile | Mobile, Aplicativo, Android, iOS, Swift, Kotlin, React Native |
 | #fullstack  | Full-stack, Fullstack, Javascript + Alguma linguagem de backend listada acima |
 | #dados  | Cientista de Dados, Data Science, Big Data |
