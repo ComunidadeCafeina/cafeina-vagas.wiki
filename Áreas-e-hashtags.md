@@ -5,7 +5,6 @@
 | #frontend  | Front-end, Frontend |
 | #backend  | Back-end, Backend |
 | #fullstack  | Full-stack, Fullstack |
-| #dev  | Tag geral de desenvolvedor/programador que não se enquadra em outras hashtags |
 | #dados  | Cientista de Dados, Data Science, Big Data |
 | #BI  | BI, Business Intelligence  |
 | #dba  | Banco de Dados |
@@ -18,3 +17,11 @@
 | #QA  | QA, Quality Assurance, Analista de Qualidade, Qualidade de Software  |
 | #UX_UI  | UX/UI |
 | #produtos  | Agilidade, Agilista, Product Owner (PO), Scrum Master (SM), Agile Master (AM) |
+
+## Hashtags neutras e gerais
+Nenhuma das hashtags acima fez sentido? Tente essas:
+
+| Hashtag  | Área (termos) |
+| ------------- | ------------- |
+| #dev  | Tag geral de desenvolvedor/programador que não se enquadra em outras hashtags |
+| #tecnologia  | Quando é uma vaga ou curso que não especifica direito qual a área de tecnologia |
