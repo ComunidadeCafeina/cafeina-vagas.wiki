@@ -6,14 +6,15 @@
 | #backend  | Back-end, Backend, Java, Spring, Springboot, Dot Net, .NET, C#, C-sharp, Python, PHP, Go, Golang, Node, Ruby, Ruby on Rails |
 | #mobile | Mobile, Aplicativo, Android, iOS, Swift, Kotlin, Ionic, React Native |
 | #fullstack  | Full-stack, Fullstack, Javascript + Alguma linguagem de backend listada acima |
-| #dados  | Cientista de Dados, Data Science, Big Data |
+| #games  | Games, Jogos |
+| #dados  | Cientista de Dados, Data Science, Big Data, Engenharia de Dados |
 | #BI  | BI, Business Intelligence  |
-| #dba  | Banco de Dados |
-| #suporte  | Suporte Técnico |
+| #dba  | Banco de Dados, Oracle, Database, PostgreSQL |
+| #suporte  | Suporte Técnico, Sustentação |
 | #infra  | Infraestrutura |
 | #devops  | DevOps |
 | #cloud  | Cloud, Nuvem, AWS, Azure, Google Cloud Platform (GCP)  |
-| #segurança  | Analista de Segurança, Red Team, Blue Team, Cyber Security |
+| #segurança  | Analista de Segurança, Red Team, Blue Team, Cyber Security, CloudSec, DevSecOps |
 | #nocode #lowcode  | SAP, Sales Force  |
 | #QA  | QA, Quality Assurance, Analista de Qualidade, Qualidade de Software, Testes, Tester, Automação de Testes  |
 | #UX_UI  | UX/UI |
@@ -31,3 +32,5 @@ Nenhuma das hashtags acima fez sentido? Tente essas:
 
 * **Na dúvida, perguntar para os outros admins da equipe.**
 * Não confundir **Java** com **Javascript**: Java é para #backend e Javascript é para #frontend.
+* Vagas de Tech Lead, Team Lead, etc, costumam SEMPRE pedir experiência, por isso não são pra iniciantes.
+* Não postamos vagas de Designer, Product Designer, Ilustrador, Game Designer, etc, pois isso está mais voltado para a área artes/desenho e não tecnologia em si.
