@@ -17,7 +17,7 @@
 | #nocode #lowcode  | SAP, Sales Force  |
 | #QA  | QA, Quality Assurance, Analista de Qualidade, Qualidade de Software  |
 | #UX_UI  | UX/UI |
-| #produtos  | Agilidade, Agilista, Product Owner (PO), Scrum Master (SM), Agile Master (AM) |
+| #produtos  | Agilidade, Agilista, Product Owner (PO), Scrum Master (SM), Agile Master (AM), Product Manager (PM) |
 
 ## ✅ Hashtags neutras e gerais
 Nenhuma das hashtags acima fez sentido? Tente essas:
