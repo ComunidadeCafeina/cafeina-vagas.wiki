@@ -2,9 +2,9 @@
 
 | Hashtag  | Área (termos) |
 | ------------- | ------------- |
-| #frontend  | Front-end, Frontend |
-| #backend  | Back-end, Backend |
-| #fullstack  | Full-stack, Fullstack |
+| #frontend  | Front-end, Frontend, Javascript |
+| #backend  | Back-end, Backend, Java, Dot Net, .NET, Python, Go, Golang, Node |
+| #fullstack  | Full-stack, Fullstack, Javascript + Alguma linguagem de backend listada acima |
 | #dados  | Cientista de Dados, Data Science, Big Data |
 | #BI  | BI, Business Intelligence  |
 | #dba  | Banco de Dados |
@@ -18,10 +18,15 @@
 | #UX_UI  | UX/UI |
 | #produtos  | Agilidade, Agilista, Product Owner (PO), Scrum Master (SM), Agile Master (AM) |
 
-## Hashtags neutras e gerais
+## ✅ Hashtags neutras e gerais
 Nenhuma das hashtags acima fez sentido? Tente essas:
 
 | Hashtag  | Área (termos) |
 | ------------- | ------------- |
 | #dev  | Tag geral de desenvolvedor/programador que não se enquadra em outras hashtags |
 | #tecnologia  | Quando é uma vaga ou curso que não especifica direito qual a área de tecnologia |
+
+## 💡 Dicas bacanas
+
+* **Na dúvida, perguntar para os outros admins da equipe.**
+* Não confundir **Java** com **Javascript**: Java é para #backend e Javascript é para #frontend.
