@@ -88,6 +88,7 @@ Requistos: (em negrito)
 Tags de diversidade:
 ```
 ♀️ #ParaMulheres
+♀️ #ParaMulheresNegras
 ✊🏿 #PessoasNegras
 🏳️‍🌈 #LGBTQIA+
 ♿️ #PCD
