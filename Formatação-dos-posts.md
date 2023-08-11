@@ -71,6 +71,26 @@ Descrição resumida do curso/evento/artigo/dica
 
 ***
 
+#### Modelo básico para concursos:
+```
+#concurso
+🧒🏽 Nível 
+🌎 Local
+💰 Salário 
+🗓 Inscrições até:
+💸 Taxa de Inscrição:
+📋 Data da prova: 
+
+
+Descrição do cargo
+
+🔗 Link da página
+
+☕️ Acompanhe vagas e conteúdos para iniciantes em TI no Telegram da @CafeinaVagas (em itálico)
+```
+
+***
+
 #### Modelo simples para requisitos:
 
 ```
